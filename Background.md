@@ -1,1 +1,1 @@
-This is a public and free web application that coverts gallons to litres and vice versa. You can use it when creating budgets for gas and at could be used for conversion purposes at gas stations.
+This is a public and free utility web application that coverts gallons to litres and vice versa. You can use it when creating budgets for gas and at could be used for conversion purposes at gas stations. It would be built with vanilla Javascript and Tailwind CSS and HTML. This app would be deployed on Heroku.
