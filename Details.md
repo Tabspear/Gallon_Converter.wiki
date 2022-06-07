@@ -1,0 +1,1 @@
+This utility app is designed to take in values in gallons and convert them to litres and take values in litres and convert them to gallons. This app would display the converted the converted values which can be shared across social media platforms.
