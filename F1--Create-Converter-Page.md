@@ -1,4 +1,4 @@
-1. sidebar which would contain contact, and logo would be on page
+1. sidebar which would contain About, contact, and logo would be on page
 
 2.  The footer would contain social media icons(Facebook, Twitter, Instagram, Whatspp) and copyright
 3.  All pop up details for each tab
